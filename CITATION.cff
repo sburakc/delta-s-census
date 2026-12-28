@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+message: "Please cite the article and this record."
+title: "How often does Delta S mislead? Data and code of a census of 720 adaptive finite element runs"
+type: dataset
+authors:
+  - family-names: "Celik"
+    given-names: "Suleyman Burak"
+    orcid: "https://orcid.org/0000-0001-9081-1146"
+    affiliation: "Secretariat of Defence Industries (SSB)"
+version: "1.0.0"
+doi: 10.5281/zenodo.25718349
+license:
+  - CC-BY-4.0
+  - MIT
+abstract: "Records of 720 adaptive finite element runs on 120 random waveguide structures, their reference solutions by an integral equation and mode matching, the census in the independent program EMerge, a three-cavity filter and two sharp resonators; scripts that recompute every table and figure of the article, the solvers, the frozen protocols and a tool that applies the stopping rule three consecutive passes with Delta S < T/c(g) to a user's own run. The scripts were written with the assistance of AI tools and checked by the author's verification protocol. The article contains the AI use statement."
+keywords:
+  - adaptive mesh refinement
+  - finite element method
+  - scattering parameters
+  - error estimation
+  - stopping criterion
+  - waveguide discontinuities
+references:
+  - type: article
+    title: "How Often Does Delta S Mislead? A Census of 720 Adaptive Finite Element Runs and a Stopping Rule Tied to the Mesh Growth Ratio"
+    authors:
+      - family-names: "Celik"
+        given-names: "Suleyman Burak"
+    year: 2026

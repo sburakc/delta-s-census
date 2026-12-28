@@ -1,0 +1,356 @@
+== Table I: six configurations of the census
+PASS  Table I, second order, g=1.30, budget                      printed 250 000                  found 250 000
+PASS  Table I, second order, g=1.30, solved meshes               printed 2216                     found 2216
+PASS  Table I, second order, g=1.30, CPU hours                   printed 11.7                     found 11.7
+PASS  Table I, second order, g=1.15, budget                      printed 250 000                  found 250 000
+PASS  Table I, second order, g=1.15, solved meshes               printed 3965                     found 3965
+PASS  Table I, second order, g=1.15, CPU hours                   printed 23.6                     found 23.6
+PASS  Table I, second order, g=1.60, budget                      printed 250 000                  found 250 000
+PASS  Table I, second order, g=1.60, solved meshes               printed 1280                     found 1280
+PASS  Table I, second order, g=1.60, CPU hours                   printed 5.9                      found 5.9
+PASS  Table I, second order, fine start, budget                  printed 250 000                  found 250 000
+PASS  Table I, second order, fine start, solved meshes           printed 1792                     found 1792
+PASS  Table I, second order, fine start, CPU hours               printed 11.2                     found 11.2
+PASS  Table I, first order, g=1.30, budget                       printed 300 000                  found 300 000
+PASS  Table I, first order, g=1.30, solved meshes                printed 2780                     found 2780
+PASS  Table I, first order, g=1.30, CPU hours                    printed 14.5                     found 14.5
+PASS  Table I, third order, g=1.30, budget                       printed 180 000                  found 180 000
+PASS  Table I, third order, g=1.30, solved meshes                printed 1569                     found 1569
+PASS  Table I, third order, g=1.30, CPU hours                    printed 6.0                      found 6.0
+PASS  Table I, total runs                                        printed 720                      found 720
+PASS  Table I, total solved meshes (also Sec. I)                 printed 13602                    found 13602
+PASS  Table I, total CPU hours                                   printed 73                       found 73
+== Table II: false stops for T = 0.02
+PASS  Table II, dS<T, one pass, first order, g=1.30              printed 114/116 (98%)            found 114/116 (98%)
+PASS  Table II, dS<T, one pass, second order, g=1.30             printed 96/116 (83%)             found 96/116 (83%)
+PASS  Table II, dS<T, one pass, third order, g=1.30              printed 48/113 (42%)             found 48/113 (42%)
+PASS  Table II, dS<T, one pass, second order, fine start         printed 72/117 (62%)             found 72/117 (62%)
+PASS  Table II, dS<T, one pass, second order, g=1.15             printed 103/120 (86%)            found 103/120 (86%)
+PASS  Table II, dS<T, one pass, second order, g=1.60             printed 76/111 (68%)             found 76/111 (68%)
+PASS  Table II, dS<T/2, one pass, first order, g=1.30            printed 100/111 (90%)            found 100/111 (90%)
+PASS  Table II, dS<T/2, one pass, second order, g=1.30           printed 86/113 (76%)             found 86/113 (76%)
+PASS  Table II, dS<T/2, one pass, third order, g=1.30            printed 43/110 (39%)             found 43/110 (39%)
+PASS  Table II, dS<T/2, one pass, second order, fine start       printed 66/112 (59%)             found 66/112 (59%)
+PASS  Table II, dS<T/2, one pass, second order, g=1.15           printed 97/117 (83%)             found 97/117 (83%)
+PASS  Table II, dS<T/2, one pass, second order, g=1.60           printed 42/107 (39%)             found 42/107 (39%)
+PASS  Table II, dS<T/c(g), one pass, first order, g=1.30         printed 30/97 (31%)              found 30/97 (31%)
+PASS  Table II, dS<T/c(g), one pass, second order, g=1.30        printed 27/104 (26%)             found 27/104 (26%)
+PASS  Table II, dS<T/c(g), one pass, third order, g=1.30         printed 23/104 (22%)             found 23/104 (22%)
+PASS  Table II, dS<T/c(g), one pass, second order, fine start    printed 17/103 (17%)             found 17/103 (17%)
+PASS  Table II, dS<T/c(g), one pass, second order, g=1.15        printed 39/109 (36%)             found 39/109 (36%)
+PASS  Table II, dS<T/c(g), one pass, second order, g=1.60        printed 16/103 (16%)             found 16/103 (16%)
+PASS  Table II, dS<T, three passes, first order, g=1.30          printed 102/111 (92%)            found 102/111 (92%)
+PASS  Table II, dS<T, three passes, second order, g=1.30         printed 69/113 (61%)             found 69/113 (61%)
+PASS  Table II, dS<T, three passes, third order, g=1.30          printed 34/109 (31%)             found 34/109 (31%)
+PASS  Table II, dS<T, three passes, second order, fine start     printed 45/113 (40%)             found 45/113 (40%)
+PASS  Table II, dS<T, three passes, second order, g=1.15         printed 94/119 (79%)             found 94/119 (79%)
+PASS  Table II, dS<T, three passes, second order, g=1.60         printed 25/105 (24%)             found 25/105 (24%)
+PASS  Table II, dS<T/2, three passes, first order, g=1.30        printed 70/102 (69%)             found 70/102 (69%)
+PASS  Table II, dS<T/2, three passes, second order, g=1.30       printed 30/108 (28%)             found 30/108 (28%)
+PASS  Table II, dS<T/2, three passes, third order, g=1.30        printed 26/105 (25%)             found 26/105 (25%)
+PASS  Table II, dS<T/2, three passes, second order, fine start   printed 21/107 (20%)             found 21/107 (20%)
+PASS  Table II, dS<T/2, three passes, second order, g=1.15       printed 80/114 (70%)             found 80/114 (70%)
+PASS  Table II, dS<T/2, three passes, second order, g=1.60       printed 3/100 (3%)               found 3/100 (3%)
+PASS  Table II, dS<T/c(g), three passes, first order, g=1.30     printed 2/82 (2.4%)              found 2/82 (2.4%)
+PASS  Table II, dS<T/c(g), three passes, second order, g=1.30    printed 2/100 (2.0%)             found 2/100 (2.0%)
+PASS  Table II, dS<T/c(g), three passes, third order, g=1.30     printed 1/91 (1.1%)              found 1/91 (1.1%)
+PASS  Table II, dS<T/c(g), three passes, second order, fine start printed 1/98 (1.0%)              found 1/98 (1.0%)
+PASS  Table II, dS<T/c(g), three passes, second order, g=1.15    printed 1/100 (1.0%)             found 1/100 (1.0%)
+PASS  Table II, dS<T/c(g), three passes, second order, g=1.60    printed 0/90 (0.0%)              found 0/90 (0.0%)
+PASS  Table II, upper 95% bound, first order, g=1.30             printed 7.5%                     found 7.5%
+PASS  Table II, median element factor, first order, g=1.30       printed 23.4                     found 23.4
+PASS  Table II, upper 95% bound, second order, g=1.30            printed 6.2%                     found 6.2%
+PASS  Table II, median element factor, second order, g=1.30      printed 13.8                     found 13.8
+PASS  Table II, upper 95% bound, third order, g=1.30             printed 5.1%                     found 5.1%
+PASS  Table II, median element factor, third order, g=1.30       printed 3.2                      found 3.2
+PASS  Table II, upper 95% bound, second order, fine start        printed 4.7%                     found 4.7%
+PASS  Table II, median element factor, second order, fine start  printed 6.1                      found 6.1
+PASS  Table II, upper 95% bound, second order, g=1.15            printed 4.7%                     found 4.7%
+PASS  Table II, median element factor, second order, g=1.15      printed 11.6                     found 11.6
+PASS  Table II, upper 95% bound, second order, g=1.60            printed 3.3%                     found 3.3%
+PASS  Table II, median element factor, second order, g=1.60      printed 10.6                     found 10.6
+== Table III: four tolerances, second order, g = 1.30
+PASS  Table III, T=0.05, one pass, T                             printed 64/120 (53%)             found 64/120 (53%)
+PASS  Table III, T=0.05, three passes, T                         printed 40/118 (34%)             found 40/118 (34%)
+PASS  Table III, T=0.05, three passes, T/c(g)                    printed 0/106 (0%)               found 0/106 (0%)
+PASS  Table III, T=0.03, one pass, T                             printed 84/119 (71%)             found 84/119 (71%)
+PASS  Table III, T=0.03, three passes, T                         printed 57/116 (49%)             found 57/116 (49%)
+PASS  Table III, T=0.03, three passes, T/c(g)                    printed 1/104 (1%)               found 1/104 (1%)
+PASS  Table III, T=0.02, one pass, T                             printed 96/116 (83%)             found 96/116 (83%)
+PASS  Table III, T=0.02, three passes, T                         printed 69/113 (61%)             found 69/113 (61%)
+PASS  Table III, T=0.02, three passes, T/c(g)                    printed 2/100 (2%)               found 2/100 (2%)
+PASS  Table III, T=0.01, one pass, T                             printed 102/113 (90%)            found 102/113 (90%)
+PASS  Table III, T=0.01, three passes, T                         printed 79/108 (73%)             found 79/108 (73%)
+PASS  Table III, T=0.01, three passes, T/c(g)                    printed 0/81 (0%)                found 0/81 (0%)
+== Table IV: rate q and ratio E/dS at g = 1.30
+PASS  Table IV, measured rate, family P, order 1                 printed 0.62                     found 0.62
+PASS  Table IV, measured rate, family P, order 2                 printed 0.84                     found 0.84
+PASS  Table IV, measured rate, family P, order 3                 printed 0.81                     found 0.81
+PASS  Table IV, measured rate, family K, order 1                 printed 0.62                     found 0.62
+PASS  Table IV, measured rate, family K, order 2                 printed 0.90                     found 0.90
+PASS  Table IV, measured rate, family K, order 3                 printed 0.84                     found 0.84
+PASS  Table IV, measured rate, family R, order 1                 printed 0.61                     found 0.61
+PASS  Table IV, measured rate, family R, order 2                 printed 0.89                     found 0.89
+PASS  Table IV, measured rate, family R, order 3                 printed 0.87                     found 0.87
+PASS  Table IV, measured rate, family D, order 1                 printed 0.63                     found 0.63
+PASS  Table IV, measured rate, family D, order 2                 printed 1.00†                    found 1.00†
+PASS  Table IV, measured rate, family D, order 3                 printed 1.19†                    found 1.19†
+PASS  Table IV, measured rate, family *, order 1                 printed 0.62                     found 0.62
+PASS  Table IV, measured rate, family *, order 2                 printed 0.89                     found 0.89
+PASS  Table IV, measured rate, family *, order 3                 printed 0.84                     found 0.84
+PASS  Table IV, ratio from Eq. (2) with measured rate, order 1   printed 5.69                     found 5.69
+PASS  Table IV, measured ratio E/dS, median, order 1             printed 4.80                     found 4.80
+PASS  Table IV, ratio from Eq. (2) with measured rate, order 2   printed 3.81                     found 3.81
+PASS  Table IV, measured ratio E/dS, median, order 2             printed 3.50                     found 3.50
+PASS  Table IV, ratio from Eq. (2) with measured rate, order 3   printed 4.07                     found 4.07
+PASS  Table IV, measured ratio E/dS, median, order 3             printed 3.81                     found 3.81
+== Table V: rule (4) by family
+PASS  Table V, P, first order, g=1.30                            printed 0/27/30                  found 0/27/30
+PASS  Table V, P, second order, g=1.30                           printed 2/30/30                  found 2/30/30
+PASS  Table V, P, third order, g=1.30                            printed 1/27/30                  found 1/27/30
+PASS  Table V, P, second order, fine start                       printed 1/30/30                  found 1/30/30
+PASS  Table V, P, second order, g=1.15                           printed 1/30/30                  found 1/30/30
+PASS  Table V, P, second order, g=1.60                           printed 0/28/30                  found 0/28/30
+PASS  Table V, K, first order, g=1.30                            printed 0/30/30                  found 0/30/30
+PASS  Table V, K, second order, g=1.30                           printed 0/30/30                  found 0/30/30
+PASS  Table V, K, third order, g=1.30                            printed 0/30/30                  found 0/30/30
+PASS  Table V, K, second order, fine start                       printed 0/30/30                  found 0/30/30
+PASS  Table V, K, second order, g=1.15                           printed 0/30/30                  found 0/30/30
+PASS  Table V, K, second order, g=1.60                           printed 0/30/30                  found 0/30/30
+PASS  Table V, R, first order, g=1.30                            printed 0/8/30                   found 0/8/30
+PASS  Table V, R, second order, g=1.30                           printed 0/11/30                  found 0/11/30
+PASS  Table V, R, third order, g=1.30                            printed 0/5/30                   found 0/5/30
+PASS  Table V, R, second order, fine start                       printed 0/9/30                   found 0/9/30
+PASS  Table V, R, second order, g=1.15                           printed 0/11/30                  found 0/11/30
+PASS  Table V, R, second order, g=1.60                           printed 0/4/30                   found 0/4/30
+PASS  Table V, D, first order, g=1.30                            printed 2/17/30                  found 2/17/30
+PASS  Table V, D, second order, g=1.30                           printed 0/29/30                  found 0/29/30
+PASS  Table V, D, third order, g=1.30                            printed 0/29/30                  found 0/29/30
+PASS  Table V, D, second order, fine start                       printed 0/29/30                  found 0/29/30
+PASS  Table V, D, second order, g=1.15                           printed 0/29/30                  found 0/29/30
+PASS  Table V, D, second order, g=1.60                           printed 0/28/30                  found 0/28/30
+PASS  Table V, resonator, budget 1.6 million unknowns            printed 0/22/30                  found 0/22/30
+== Sections I-IV
+PASS  Sec. III-A, k0 range (lower), units of pi/a                printed 1.20                     found 1.20
+PASS  Sec. III-A, k0 range (upper), units of pi/a                printed 1.81                     found 1.81
+PASS  Sec. III-A, window width within 0.2a-0.8a                  printed True                     found True
+PASS  Sec. III-A, window height within 0.08a-0.38a               printed True                     found True
+PASS  Sec. III-A, wall thickness within 0.03a-0.25a              printed True                     found True
+PASS  Sec. III-A, eps_r within 2-12                              printed True                     found True
+PASS  Sec. III-A, loaded Q of the resonators at least 10 (lowest 10.5) printed True                     found True
+PASS  Sec. III-A, loaded Q of the resonators, highest            printed 155                      found 155
+PASS  Sec. III-A, resonators at resonance / upper half power / off printed 10/10/10                 found 10/10/10
+PASS  Sec. III-C, structures with thin sheets                    printed 49                       found 49
+PASS  Sec. III-B, two settings of the reference differ by at most printed 3.6e-04                  found 3.6e-04
+PASS  Sec. III-B, ... which is 1/56 of T (T/difference)          printed 1/56                     found 1/56
+PASS  Sec. III-B, hp-FEM check covers the first three of each family and the seven false stops printed True                     found True
+PASS  Sec. III-B, hp-FEM difference, smallest                    printed 5e-06                    found 5e-06
+PASS  Sec. III-B, hp-FEM difference, largest                     printed 1.7e-03                  found 1.7e-03
+PASS  Sec. III-B, largest hp difference belongs to a resonator at resonance printed resonance                found resonance
+PASS  Sec. III-B, hp difference for the seven false stops, at most printed 4.7e-04                  found 4.7e-04
+PASS  Sec. III-C, passes with growth above 1.1g (range)          printed 0.1%-3.5%                found 0.1%-3.5%
+PASS  Sec. III-C, ... always on meshes with fewer than 1700 elements printed True                     found True
+PASS  Sec. III-D, rule with the three faulty records             printed 5 of 100                 found 5 of 100
+PASS  Sec. III-D, T/7 and T/c(1.30) give the same stops (difference of divisors) printed 0.3%                     found 0.3%
+PASS  Sec. II-B, rate needed for g^q > 2 at g = 1.30             printed 2.64                     found 2.64
+PASS  Sec. II-B, ratio for q = 2p/3, p = 2                       printed 2.4                      found 2.4
+PASS  Sec. II-B, ratio for q = 2p/3, p = 3                       printed 1.4                      found 1.4
+PASS  Sec. II-C, c(g) for g = 1.15, 1.30, 1.60                   printed 13.65, 6.98, 3.62        found 13.65, 6.98, 3.62
+PASS  Sec. II-D, q* for g = 1.15, 1.30, 1.60                     printed 0.47, 0.45, 0.43         found 0.47, 0.45, 0.43
+PASS  Sec. II-D, q* <= 1/2 for 1 < g <= 100 000 (dense grid)     printed True                     found True
+PASS  Sec. II-D, 3/c(g) at g = 1.30                              printed 0.43                     found 0.43
+PASS  Sec. VII-A, divisor at 30% growth                          printed 7.0                      found 7.0
+PASS  Sec. VII-A, tolerance for T = 0.02 at g = 1.30             printed 0.0029                   found 0.0029
+PASS  Sec. IV-A, usual criterion, second order, g = 1.30         printed 96 of 116                found 96 of 116
+PASS  Sec. IV-A, share of false stops of the usual criterion (range) printed 42%-98%                  found 42%-98%
+PASS  Fig. 3, structure family (thick window)                    printed K                        found K
+PASS  Fig. 1, structure closest to the median among all usual stops printed K18                      found K18
+PASS  Fig. 1, elements of the three meshes                       printed 115, 341, 2720           found 115, 341, 2720
+PASS  Fig. 1, dS at the usual stop and largest of the last three dS at the stop of the rule printed 0.0090, 0.0027           found 0.0090, 0.0027
+PASS  Fig. 1, true error of the three meshes                     printed 0.098, 0.045, 0.008      found 0.098, 0.045, 0.008
+PASS  Fig. 3 / Sec. IV-A, usual stop at pass                     printed 4                        found 4
+PASS  Fig. 3 / Sec. IV-A, elements at the usual stop             printed 341                      found 341
+PASS  Fig. 3, dS at the usual stop                               printed 0.009                    found 0.009
+PASS  Fig. 3 / Sec. IV-A, E at the usual stop                    printed 0.045                    found 0.045
+PASS  Fig. 3, E at the stop of the rule                          printed 0.008                    found 0.008
+PASS  Sec. IV-A / Fig. 4, median E/T at the usual stop, order 1  printed 3.8                      found 3.8
+PASS  Sec. IV-A / Fig. 4, 90% quantile of E/T, order 1           printed 9.9                      found 9.9
+PASS  Sec. IV-A / Fig. 4, median E/T at the usual stop, order 2  printed 2.3                      found 2.3
+PASS  Sec. IV-A / Fig. 4, 90% quantile of E/T, order 2           printed 6.1                      found 6.1
+PASS  Sec. IV-A / Fig. 4, median E/T at the usual stop, order 3  printed 0.93                     found 0.93
+PASS  Sec. IV-A / Fig. 4, 90% quantile of E/T, order 3           printed 3.5                      found 3.5
+PASS  Sec. IV-A, usual criterion from T = 0.05 to 0.01           printed 53% to 90%               found 53% to 90%
+PASS  Sec. IV-A, rule at the four tolerances, at most            printed 2                        found 2
+PASS  Sec. IV-B, passes with E > dS                              printed 12 269 of 12 882         found 12 269 of 12 882
+PASS  Abstract / Sec. IV-B, share of passes with E > dS          printed 95%                      found 95%
+PASS  Sec. IV-B, share E > dS in the second half, E > 0.002, g = 1.30 printed 98%-99%                  found 98%-99%
+PASS  Sec. IV-B, predicted ratio (range)                         printed 3.8-5.7                  found 3.8-5.7
+PASS  Sec. IV-B, measured median ratio (range)                   printed 3.5-4.8                  found 3.5-4.8
+PASS  Sec. IV-B, measured median rate, second and third order    printed 0.89 and 0.84            found 0.89 and 0.84
+PASS  Sec. IV-B, first order: share of runs with a rate below 2/3 printed 78%                      found 78%
+PASS  Sec. IV-B, passes with E > T that have three predecessors  printed 4015                     found 4015
+PASS  Sec. IV-B, mean rate below q* (range over configurations)  printed 7%-30%                   found 7%-30%
+PASS  Sec. IV-B, three steps below T/c(g) among them             printed 7                        found 7
+PASS  Sec. IV-B, mean rates of these seven (range)               printed 0.03-0.22                found 0.03-0.22
+PASS  Sec. II-D, triangle inequality over three passes, violations printed 0                        found 0
+PASS  Sec. IV-C, median usual stop at second order (pass)        printed 3                        found 3
+PASS  Sec. IV-C, at least 6 passes, order 2                      printed 61%                      found 61%
+PASS  Sec. IV-C, at least 6 passes, order 3                      printed 24%                      found 24%
+PASS  Sec. IV-C, at least 8 passes, order 2                      printed 42%                      found 42%
+PASS  Sec. IV-C, at least 8 passes, order 3                      printed 16%                      found 16%
+PASS  Sec. IV-C, three passes below T, second order              printed 83% to 61%               found 83% to 61%
+PASS  Sec. IV-C, one pass below T/2, second order                printed 76%                      found 76%
+PASS  Sec. IV-C / Sec. I, one pass below T/c(g), second order    printed 26%                      found 26%
+PASS  Sec. IV-C, usual criterion on the runs that the rule stops printed 29%-98%                  found 29%-98%
+PASS  Sec. IV-C, runs without a stop of the rule, usual stops in them, false ones printed 159, 132, 132            found 159, 132, 132
+PASS  Sec. IV-C, rule, second order, g = 1.30                    printed 2 of 100                 found 2 of 100
+PASS  Abstract / Sec. IV-C, share of false stops of the rule (range) printed 0-2.4%                   found 0-2.4%
+PASS  Abstract / Sec. IV-C, one-sided 95% upper bounds (range)   printed 3.3%-7.5%                found 3.3%-7.5%
+PASS  Sec. IV-C, published schedule (three passes below 0.01, at least eight passes) printed 18 of 108                found 18 of 108
+PASS  Sec. IV-C / Fig. 5, share at D = c(g) for the three orders (range) printed 1.1%-2.4%                found 1.1%-2.4%
+PASS  Sec. IV-C, first order, D = 6                              printed 5 of 88                  found 5 of 88
+PASS  Sec. IV-C, without the factor 4/3 (three orders)           printed 11 of 94, 6 of 104 and 5 of 97 found 11 of 94, 6 of 104 and 5 of 97
+PASS  Sec. IV-C, stricter rule with a factor of two              printed 1 false stop in 498      found 1 false stop in 498
+PASS  Sec. IV-C, ... runs of each configuration that reach it    printed 62-95                    found 62-95
+PASS  Sec. IV-D, T/7 at g = 1.15                                 printed 10 of 105                found 10 of 105
+PASS  Sec. IV-D, ... all ten are thin windows                    printed 10 thin windows          found 10 thin windows
+PASS  Sec. IV-D, T/7 at g = 1.60: false stops, runs that reach it printed 0, 76                    found 0, 76
+PASS  Sec. IV-D, rule at g = 1.15, 1.30, 1.60                    printed 1 of 100, 2 of 100 and 0 of 90 found 1 of 100, 2 of 100 and 0 of 90
+PASS  Sec. IV-D, resonators that stop at g = 1.15, 1.30, 1.60    printed 11, 11 and 4             found 11, 11 and 4
+PASS  Sec. IV-D, family criterion satisfied by P, K, D at the three ratios printed True                     found True
+PASS  Sec. IV-E, thick windows: false stops in 180 runs          printed 0                        found 0
+PASS  Sec. IV-E, the seven false stops: thin windows, dielectric blocks printed 5, 2                     found 5, 2
+PASS  Sec. IV-E, largest true error of the seven                 printed 0.032                    found 0.032
+PASS  Sec. IV-E, elements at these stops (second and third order) printed 665-4939                 found 665-4939
+PASS  Sec. IV-E, dS rises above T/c(g) again in all seven        printed True                     found True
+PASS  Sec. IV-E, true error below 0.008 at the end of these runs (largest 0.0071) printed True                     found True
+PASS  Sec. IV-E, unfinished resonator runs repeated              printed 19                       found 19
+PASS  Sec. IV-E, extension reproduces meshes and S in common passes (< 1e-9) printed True                     found True
+PASS  Sec. IV-E, extension: rule stops, without false stop       printed 22 of the 30             found 22 of the 30
+PASS  Sec. IV-E, extension: largest true error at the stop       printed 0.012                    found 0.012
+PASS  Sec. IV-E, usual criterion on the 30 resonators: stops, false printed 30, 30                   found 30, 30
+PASS  Sec. IV-E, CPU hours of the 19 runs                        printed 14.1                     found 14.1
+PASS  Sec. IV-E, median price for the 22 resonators (element count) printed 24                       found 24
+PASS  Sec. IV-F, runs that exhaust the budget before the rule    printed 159                      found 159
+PASS  Sec. IV-F, ... of them resonators                          printed 132                      found 132
+PASS  Sec. IV-F / Sec. I, bar contains the true error of the last mesh printed all 159                  found all 159
+PASS  Sec. IV-F, eight resonators that exhaust 1.6 million unknowns: bar contains E printed 8 of 8                   found 8 of 8
+PASS  Sec. IV-F, last mesh of all 720 runs: bar contains E       printed 718                      found 718
+PASS  Sec. IV-F, passes with at least three predecessors         printed 11 442                   found 11 442
+PASS  Sec. IV-F, ... share in which the bar contains E           printed 99%                      found 99%
+PASS  Sec. IV-F, unfinished second-order runs: median U          printed 0.089                    found 0.089
+PASS  Sec. IV-F, ... median true error                           printed 0.031                    found 0.031
+PASS  Sec. IV-G, element factor, orders 1, 2, 3                  printed 23, 14 and 3.2           found 23, 14 and 3.2
+PASS  Sec. IV-G, element factor, second order, fine start        printed 6.1                      found 6.1
+PASS  Sec. IV-G, time factor, orders 1, 2, 3                     printed 35, 36 and 9.7           found 35, 36 and 9.7
+PASS  Sec. IV-G, elements relative to the first mesh with E below T for good printed 3.7-6.4                  found 3.7-6.4
+PASS  Sec. IV-G, structures on which the rule stops at both orders printed 91                       found 91
+PASS  Sec. IV-G, third order / second order time, median         printed 0.50                     found 0.50
+PASS  Sec. IV-G, third order faster                              printed 85%                      found 85%
+PASS  Sec. VII-A, mean growth of the last three passes           printed 2 to 4 of 100            found 2 to 4 of 100
+PASS  Sec. VII-A, smallest ratio of the last three passes        printed 2 of 99                  found 2 of 99
+== Section V: filter, Table VI
+PASS  Sec. V-A, return loss of the reference                     printed 19.99                    found 19.99
+PASS  Sec. V-A, 3-dB bandwidth of the reference                  printed 4.6%                     found 4.6%
+PASS  Sec. V-A, two settings of the reference differ over the sweep by at most printed 1.2e-04                  found 1.2e-04
+PASS  Sec. V-A, cavity lengths d1, d2                            printed 0.783, 0.845             found 0.783, 0.845
+PASS  Sec. V-A, iris widths (outer, inner) and height            printed 0.432, 0.257, 0.3        found 0.432, 0.257, 0.3
+PASS  Sec. V-A, fourth-order hp solution: difference at centre and edges printed 1.5e-03-3.9e-03          found 1.5e-03-3.9e-03
+PASS  Fig. 8(a), rms field in the three cavities, usual stop     printed 2.69, 2.75, 1.64         found 2.69, 2.75, 1.64
+PASS  Fig. 8(a), rms field in the three cavities, hp solution    printed 1.98, 2.52, 1.79         found 1.98, 2.52, 1.79
+PASS  Fig. 8(a), return loss of the two solutions                printed 5.7, 19.9                found 5.7, 19.9
+PASS  Sec. V-B, field in the first cavity too strong by          printed 36%                      found 36%
+PASS  Sec. V-B, field in the last cavity too weak by             printed 9%                       found 9%
+PASS  Table VI, usual stop, p=2, k0a/pi=1.5000                   printed 516 051 & 0.0111 & 0.062 & 0.17 & 16.5 found 516 051 & 0.0111 & 0.062 & 0.17 & 16.5
+PASS  Table VI, last mesh, p=2, k0a/pi=1.5000                    printed 516 051 & 0.0111 & 0.062 & 0.17 & 16.5 found 516 051 & 0.0111 & 0.062 & 0.17 & 16.5
+PASS  Sec. V-B, 3-dB bandwidth too small at the usual stop, 2A   printed 1.4%                     found 1.4%
+PASS  Sec. V-B, largest error at the lower band edge, 2A         printed 1.4775                   found 1.4775
+PASS  Sec. V, sweep at the usual stop has the S of the run, 2A (< 1e-8) printed True                     found True
+PASS  Table VI, usual stop, p=2, k0a/pi=1.5225                   printed 324 252 & 0.0147 & 0.070 & 0.19 & 13.6 found 324 252 & 0.0147 & 0.070 & 0.19 & 13.6
+PASS  Table VI, last mesh, p=2, k0a/pi=1.5225                    printed 549 747 & 0.0144 & 0.043 & 0.10 & 16.2 found 549 747 & 0.0144 & 0.043 & 0.10 & 16.2
+PASS  Sec. V-B, 3-dB bandwidth too small at the usual stop, 2B   printed 2.9%                     found 2.9%
+PASS  Sec. V-B, largest error at the lower band edge, 2B         printed 1.4775                   found 1.4775
+PASS  Sec. V, sweep at the usual stop has the S of the run, 2B (< 1e-8) printed True                     found True
+PASS  Table VI, usual stop, p=3, k0a/pi=1.5000                   printed 50 547 & 0.0181 & 0.422 & 0.52 & 5.7 found 50 547 & 0.0181 & 0.422 & 0.52 & 5.7
+PASS  Table VI, last mesh, p=3, k0a/pi=1.5000                    printed 1 557 270 & 0.0055 & 0.028 & 0.09 & 18.2 found 1 557 270 & 0.0055 & 0.028 & 0.09 & 18.2
+PASS  Sec. V-B, 3-dB bandwidth too small at the usual stop, 3A   printed 8%                       found 8%
+PASS  Sec. V-B, largest error at the lower band edge, 3A         printed 1.4775                   found 1.4775
+PASS  Sec. V, sweep at the usual stop has the S of the run, 3A (< 1e-8) printed True                     found True
+PASS  Table VI, usual stop, p=3, k0a/pi=1.5225                   printed 64 936 & 0.0183 & 0.294 & 0.46 & 5.7 found 64 936 & 0.0183 & 0.294 & 0.46 & 5.7
+PASS  Table VI, last mesh, p=3, k0a/pi=1.5225                    printed 1 492 560 & 0.0067 & 0.023 & 0.07 & 17.9 found 1 492 560 & 0.0067 & 0.023 & 0.07 & 17.9
+PASS  Sec. V-B, 3-dB bandwidth too small at the usual stop, 3B   printed 8%                       found 8%
+PASS  Sec. V-B, largest error at the lower band edge, 3B         printed 1.4775                   found 1.4775
+PASS  Sec. V, sweep at the usual stop has the S of the run, 3B (< 1e-8) printed True                     found True
+PASS  Sec. V-B, usual criterion: all four stops false            printed 4 of 4                   found 4 of 4
+PASS  Sec. V-C, rule satisfied in none of the four runs          printed True                     found True
+PASS  Sec. V-C, true error of the last meshes (units of T)       printed 1.1-3.1                  found 1.1-3.1
+PASS  Sec. V-C, three passes below T: stops, false, E range      printed 3, 3, 0.034-0.043        found 3, 3, 0.034-0.043
+PASS  Sec. V-C, power of the error in the last passes            printed -0.85 to -0.91           found -0.85 to -0.91
+PASS  Sec. V-C, bar at the four usual stops                      printed 0.17-0.52                found 0.17-0.52
+PASS  Sec. V-C, bar at the four last meshes                      printed 0.07-0.17                found 0.07-0.17
+PASS  Sec. V-C, bar contains E at the usual stops and last meshes printed True                     found True
+PASS  Sec. V-C, bar over all passes of the four runs             printed 56 of 60                 found 56 of 60
+PASS  Sec. V-C, the exceptions: E above 0.36 and bar above 0.26  printed True                     found True
+PASS  Sec. V-D, last third-order meshes: largest error in the passband printed 0.052 and 0.058          found 0.052 and 0.058
+PASS  Sec. V-D, ... bars                                         printed 0.086 and 0.069          found 0.086 and 0.069
+PASS  Sec. VII-A, bar on the last third-order meshes             printed 0.07-0.09                found 0.07-0.09
+PASS  Sec. V-D, other five meshes: band error / E                printed 1.8-2.8                  found 1.8-2.8
+PASS  Sec. V-D, ... bar contains the band error on               printed 1                        found 1
+PASS  Sec. V-D, meshes of the third-order run within the first budget, 3A printed 14                       found 14
+PASS  Sec. V-D, meshes of the third-order run within the first budget, 3B printed 14                       found 14
+PASS  Sec. V-D, bar over the sweep contains the largest passband error printed 20 of 22                 found 20 of 22
+PASS  Sec. V-D, exceptions: error and bars                       printed 0.68, 0.49 and 0.59      found 0.68, 0.49 and 0.59
+PASS  Sec. V-D, usual criterion over the sweep never satisfied   printed True                     found True
+PASS  Sec. V-D, smallest change over the passband; error at that mesh printed 0.024; 0.74-0.77         found 0.024; 0.74-0.77
+== Section V-D: resonators with loaded Q of 2212 and 8891
+PASS  Sec. V-D, loaded quality factors                           printed 2212 and 8891            found 2212 and 8891
+PASS  Sec. V-D, runs on the two structures                       printed 12                       found 12
+PASS  Sec. V-D, E above 0.4 on every mesh                        printed True                     found True
+PASS  Sec. V-D, bar at a single frequency contains E             printed 20 of 158                found 20 of 158
+PASS  Sec. V-D, rule with T = 0.02 or 0.05 stops                 printed 0                        found 0
+PASS  Sec. V-D, rule with T = 0.10: false stops                  printed 9                        found 9
+PASS  Sec. V-D, sweep of +-1%: bar larger than two in all passes printed 25                       found 25
+PASS  Sec. V-D, sweep of +-1%: usual criterion never satisfied   printed True                     found True
+PASS  Sec. V-D, the mesh shifts the resonance by up to           printed 0.34%                    found 0.34%
+PASS  Sec. V-D, step of 0.9 bandwidths: bar above 1.3 in every pass printed True                     found True
+PASS  Sec. V-D, largest error of the sweep, 31 meshes            printed 0.70-1.04                found 0.70-1.04
+== Section VI: independent program (EMerge 3.0.10), Table VII
+PASS  Sec. VI, runs; meshes in the 120 runs                      printed 120; 1918                found 120; 1918
+PASS  Sec. VI, budget of 250 000 unknowns respected              printed True                     found True
+PASS  Sec. VI, pilot structures not in the census                printed 17                       found 17
+PASS  Sec. VI, median rate of the slowest pilot family, about 0.445 (found 0.4460, family P) printed True                     found True
+PASS  Sec. VI, divisor with the measured rate                    printed 10.8                     found 10.8
+PASS  Sec. VI, required mean rate lowered from q* to             printed 0.45 to 0.31             found 0.45 to 0.31
+PASS  Table VII, family P                                        printed 29/30 & 27/30 & 3/18 & 0/12 found 29/30 & 27/30 & 3/18 & 0/12
+PASS  Table VII, family K                                        printed 18/30 & 11/30 & 0/29 & 0/27 found 18/30 & 11/30 & 0/29 & 0/27
+PASS  Table VII, family R                                        printed 24/24 & 17/17 & 0/2 & 0/1 found 24/24 & 17/17 & 0/2 & 0/1
+PASS  Table VII, family D                                        printed 3/30 & 1/30 & 0/30 & 0/30 found 3/30 & 1/30 & 0/30 & 0/30
+PASS  Table VII, all                                             printed 74/114 & 56/107 & 3/79 & 0/70 found 74/114 & 56/107 & 3/79 & 0/70
+PASS  Table VII, share                                           printed 65% & 52% & 3.8% & 0%    found 65% & 52% & 3.8% & 0%
+PASS  Table VII, upper 95% bound                                 printed 72% & 61% & 9.5% & 4.2%  found 72% & 61% & 9.5% & 4.2%
+PASS  Sec. VI, default limit of six passes: runs that stop, false printed 105, 65                  found 105, 65
+PASS  Sec. VI, E > dS in the passes                              printed 95%                      found 95%
+PASS  Sec. VI, the three false stops are thin windows            printed 3 thin windows           found 3 thin windows
+PASS  Sec. VI, largest error of the false stops                  printed 2.6 T                    found 2.6 T
+PASS  Sec. VI, expected at most (Eq. (5) with a mean rate of 0.35) printed 1.4 T                    found 1.4 T
+PASS  Sec. VI, mean rate in the three false stops                printed 0.06, 0.25 and 0.29      found 0.06, 0.25 and 0.29
+PASS  Sec. VI, rule at T = 0.05, 0.03, 0.01                      printed 8 of 103 (7.8%), 9 of 96 (9.4%) and 1 of 63 (1.6%) found 8 of 103 (7.8%), 9 of 96 (9.4%) and 1 of 63 (1.6%)
+PASS  Sec. VI, false stops at 0.03 that are thin windows         printed 7 of the 9               found 7 of the 9
+PASS  Sec. VI, divisor 10.8 at T = 0.05, 0.03, 0.01              printed 2 of 96, 2 of 78 and 0 of 50 found 2 of 96, 2 of 78 and 0 of 50
+PASS  Sec. VII, share with the measured rate in the coefficient, at most printed 2.6%                     found 2.6%
+PASS  Sec. VII, rule at the other tolerances, at most            printed 9.4%                     found 9.4%
+PASS  Sec. VI, median rate of thin windows and resonators        printed 0.46 and 0.49            found 0.46 and 0.49
+PASS  Sec. VI, mean rate below q* in passes with E > T           printed 45%                      found 45%
+PASS  Abstract / Sec. VI, bar contains E in the runs that exhaust the budget printed 40 of 41                 found 40 of 41
+PASS  Sec. VI, the exception: error and bar                      printed 0.036 and 0.030          found 0.036 and 0.030
+PASS  Sec. VII-A, EMerge with the smallest ratio of the last three passes printed 5 of 81                  found 5 of 81
+PASS  Sec. VII-A, EMerge meshes grow by (median)                 printed 1.31                     found 1.31
+PASS  Sec. VI, filter: no rule satisfied within 600 000 unknowns printed True                     found True
+PASS  Sec. VI, filter: true error of the last meshes             printed 0.22 and 0.17            found 0.22 and 0.17
+PASS  Sec. VI, filter: bar contains E in all passes              printed 32                       found 32
+PASS  Sec. VI, filter: error after the default six passes        printed 1.13 and 0.88            found 1.13 and 0.88
+== Table VIII: comparison with the closest study (column "This paper")
+PASS  Table VIII, structures                                     printed 120 in 720 runs          found 120 in 720 runs
+PASS  Table VIII, false stops (usual, proposed)                  printed 42%-98% (usual), 0-2.4% (proposed) found 42%-98% (usual), 0-2.4% (proposed)
+
+344 checks passed, 0 failed, 1 s.

@@ -1,0 +1,4 @@
+structure_id,order,growth,initial_mesh,k0,unknown_budget,indicator,marking,number_of_passes,time_s,peak_memory_GB,end_reason
+P04,2,1.3,regular,4.030663374555704,250000,full,fixed_growth,19,337.5,2.168933868408203,
+P21,2,1.3,regular,4.068362486398782,250000,full,fixed_growth,19,331.9,2.2248458862304688,
+P22,2,1.3,regular,4.112344783549039,250000,full,fixed_growth,18,266.0,1.7102546691894531,
