@@ -4,6 +4,12 @@ Suleyman Burak Celik, Secretariat of Defence Industries (SSB). Version 1.0.0. DO
 
 This archive accompanies the article *How Often Does ΔS Mislead? A Census of 720 Adaptive Finite Element Runs and a Stopping Rule Tied to the Mesh Growth Ratio* by S. B. Celik (manuscript, 2026).
 
+![The same waveguide window with three meshes](figures/fig1_mesh.png)
+
+*One run of the census. A wall with a window divides a waveguide, and the wave comes from the left. The usual criterion accepts the mesh in (b), where the true error is 0.045, more than twice the tolerance of 0.02. The rule of the article continues to the mesh in (c), where it is 0.008.*
+
+**[Try it in your browser](https://sburakc.github.io/delta-s-census/)**: all 720 runs, and the rule for your own values of ΔS. No installation.
+
 **What the article shows.** Adaptive finite element programs stop when the largest change of the S-parameters between two passes, ΔS, falls below a tolerance T. The article compares 720 adaptive runs on 120 random waveguide structures with solutions of an integral equation or of mode matching, which are independent of the finite element method. With second-order elements and 30 % growth per pass, 96 of the 116 runs that stop at ΔS < 0.02 have a true error above 0.02. The rule of three consecutive passes with ΔS < T/c(g), c(g) = (4/3)/(g^(2/3) − 1), reduces the share of such false stops to 0–2.4 % in six configurations. An independent open-source program (EMerge 3.0.10) confirms both results.
 
 ![Overview](overview.png)
